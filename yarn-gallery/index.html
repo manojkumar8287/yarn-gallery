@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaurika's Yarn Gallery</title>
+  <meta name="description" content="A gallery of handmade yarn creations.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧶</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito:wght@500;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <svg class="yarn-ball" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="46" fill="#e8718d"/>
+      <g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+        <path d="M22 44c22-18 56-20 78 0"/>
+        <path d="M16 62c26-22 64-22 88 2"/>
+        <path d="M20 80c24-18 58-18 80 2"/>
+        <path d="M40 18c-14 26-12 60 6 86"/>
+        <path d="M62 14c-12 30-10 62 8 92"/>
+        <path d="M84 20c-8 26-6 54 10 78"/>
+      </g>
+    </svg>
+    <h1 id="title">Gaurika's Yarn Gallery</h1>
+    <svg class="thread" viewBox="0 0 600 30" aria-hidden="true">
+      <path d="M5 15C60-5 100 35 160 15S260-5 320 15s100 20 160 0 80-15 115 0"/>
+    </svg>
+    <p id="subtitle" class="subtitle"></p>
+    <p id="count" class="count"></p>
+  </header>
+
+  <nav class="toolbar" aria-label="Gallery controls">
+    <div class="seg" id="views">
+      <button data-view="grid" title="Grid">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+        <span>Grid</span>
+      </button>
+      <button data-view="list" title="List">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="8" rx="2"/><rect x="4" y="13" width="16" height="8" rx="2"/></svg>
+        <span>List</span>
+      </button>
+      <button data-view="swipe" title="Swipe">
+        <svg viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="2"/><rect x="1.500" y="7" width="3.500" height="10" rx="1.500"/><rect x="19" y="7" width="3.500" height="10" rx="1.500"/></svg>
+        <span>Swipe</span>
+      </button>
+    </div>
+    <div class="tools">
+      <button id="fav-filter" class="pill" title="Show favourites only" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M12 21.350l-1.450-1.320C5.400 15.360 2 12.280 2 8.500 2 5.420 4.420 3 7.500 3c1.740 0 3.410.810 4.500 2.090C13.090 3.810 14.760 3 16.500 3 19.580 3 22 5.420 22 8.500c0 3.780-3.400 6.860-8.550 11.540L12 21.350z"/></svg>
+        <span id="fav-count">0</span>
+      </button>
+      <button id="shuffle" class="pill" title="Shuffle">
+        <svg viewBox="0 0 24 24"><path d="M10.590 9.170L5.410 4 4 5.410l5.170 5.170 1.420-1.410zM14.500 4l2.040 2.040L4 18.590 5.410 20 17.960 7.460 20 9.500V4h-5.500zm.330 9.410l-1.410 1.410 3.130 3.130L14.500 20H20v-5.500l-2.040 2.040-3.130-3.130z"/></svg>
+        <span>Shuffle</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="gallery" class="gallery"></main>
+
+  <footer>Handmade with 🧶 and love</footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lb-btn lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img id="lb-img" alt="" draggable="false">
+      <figcaption><span id="lb-title"></span><span id="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" aria-label="Next">
+      <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
