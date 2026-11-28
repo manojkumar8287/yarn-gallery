@@ -44,7 +44,7 @@ img/            the pictures
    With git:
 
    ```bash
-   cd /Users/manoj.kumar/Work/Study/Experiments/yarn-gallery
+   cd /Users/test.kumar/Work/Study/Experiments/yarn-gallery
    git init -b main
    git add .
    git commit -m "Yarn gallery"
@@ -73,7 +73,7 @@ If the files did land in a sub-folder, the page still works at `https://YOUR_USE
 **With git:**
 
 ```bash
-cd /Users/manoj.kumar/Work/Study/Experiments/yarn-gallery
+cd /Users/test.kumar/Work/Study/Experiments/yarn-gallery
 cp ~/Pictures/rainbow-scarf.jpg img/
 git add img
 git commit -m "Add rainbow scarf"
@@ -134,7 +134,7 @@ Edit `config.json` on github.com (pencil icon) → Commit:
 ## 6. Test on your Mac
 
 ```bash
-cd /Users/manoj.kumar/Work/Study/Experiments/yarn-gallery
+cd /Users/test.kumar/Work/Study/Experiments/yarn-gallery
 python3 -m http.server 8000
 ```
 
